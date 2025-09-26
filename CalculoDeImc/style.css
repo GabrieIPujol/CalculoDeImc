@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+    min-height: 100vh;
+    color: #22223b;
+}
+
+header {
+    background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+    color: #fff;
+    padding: 2rem 0 1rem 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(79, 70, 229, 0.1);
+    border-bottom-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-weight: 400;
+    opacity: 0.85;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 1rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.formulario-container, .tabela-container {
+    background: #fff;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 24px rgba(79, 70, 229, 0.08);
+    padding: 2rem 2rem 1.5rem 2rem;
+    min-width: 320px;
+    max-width: 400px;
+    width: 100%;
+}
+
+.formulario-container h2, .tabela-container h2 {
+    color: #4f46e5;
+    margin-bottom: 1.2rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.input-grupo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.input-grupo label {
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+    color: #3730a3;
+}
+
+.input-grupo input {
+    padding: 0.7rem;
+    border: 1px solid #c7d2fe;
+    border-radius: 0.7rem;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.input-grupo input:focus {
+    border-color: #4f46e5;
+    outline: none;
+}
+
+button#btnAdicionar {
+    background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+    color: #fff;
+    border: none;
+    border-radius: 1rem;
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(79, 70, 229, 0.12);
+    transition: background 0.2s, transform 0.2s;
+    margin-top: 0.5rem;
+}
+
+button#btnAdicionar:hover {
+    background: linear-gradient(90deg, #4f46e5 0%, #6366f1 100%);
+    transform: translateY(-2px) scale(1.03);
+}
+
+.erro {
+    color: #ef4444;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    min-height: 1.2em;
+}
+
+.tabela-container {
+    margin-top: 1rem;
+}
+
+#tabelaPessoas {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background: #f3f4f6;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(79, 70, 229, 0.07);
+}
+
+#tabelaPessoas th, #tabelaPessoas td {
+    padding: 0.8rem 0.5rem;
+    text-align: center;
+}
+
+#tabelaPessoas th {
+    background: #6366f1;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+#tabelaPessoas td {
+    background: #fff;
+    color: #22223b;
+    font-size: 1rem;
+    border-bottom: 1px solid #e0e7ff;
+}
+
+#tabelaPessoas tr:last-child td {
+    border-bottom: none;
+}
+
+#mensagemVazia {
+    color: #64748b;
+    font-size: 1rem;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+    .formulario-container, .tabela-container {
+        max-width: 95vw;
+        padding: 1.2rem 1rem;
+    }
+}
